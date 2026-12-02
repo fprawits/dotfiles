@@ -53,6 +53,11 @@
 [mergetool "vimdiff"]
 	hideresolved = true
 	layout = "@LOCAL,REMOTE"
+[pager]
+	blame = delta
+	diff = delta
+	reflog = delta
+	show = delta
 [push]
 	default = simple
 [status]
