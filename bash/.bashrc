@@ -244,3 +244,9 @@ starship_precmd_user_func="set_win_title"
 if command -v starship &>/dev/null; then
     eval "$(starship init bash)"
 fi
+
+# added by atuin installation
+if [ -d "$HOME/.atuin" ]; then
+    . "$HOME/.atuin/bin/env"
+    eval "$(atuin init bash)"
+fi
