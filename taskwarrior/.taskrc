@@ -30,6 +30,16 @@ include /home/prawitsf/.local/share/doc/task/rc/dark-16.theme
 #include /home/prawitsf/.local/share/doc/task/rc/no-color.theme
 
 weekstart=monday
-news.version=3.4.1
+news.version=3.4.2
 
 search.case.sensitive=no
+
+# Per project urgency settings
+# used to e.g. deprioritize projects that lie in the past (and whose entries
+# are kept as a mere reminder)
+urgency.user.project.pydssim.coefficient=-5
+urgency.user.project.uniqorn.coefficient=-5
+urgency.user.project.qci-cat.coefficient=-5
+urgency.user.project.austroq.coefficient=-5
+urgency.user.project.qsnp.coefficient=-5
+urgency.user.project.ecausis.coefficient=-5
